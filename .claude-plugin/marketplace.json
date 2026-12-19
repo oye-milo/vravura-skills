@@ -4,6 +4,9 @@
     "name": "vravura",
     "url": "https://vravura.com"
   },
+  "metadata": {
+    "description": "Skills gratis de vravura"
+  },
   "plugins": [
     {
       "name": "vravura-gratis",
