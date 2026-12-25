@@ -17,7 +17,15 @@ Para quien ya usa Claude o ChatGPT y quiere que su agente haga mejor cuatro trab
 
 Sobre `icm-architect`: es una skill de terceros, con licencia MIT, incluida sin cambios y en inglés. Funciona aunque le hables en español. Los créditos están en `LICENCIA.md`.
 
-## Instalación
+## Empieza en 1 minuto
+
+1. **No abras el ZIP.** Súbelo tal cual a un chat nuevo de Claude o ChatGPT.
+2. Escribe **«Empecemos»** y contesta lo que te pregunte.
+3. Al terminar te devuelve un ZIP con tu avance. Guárdalo: la próxima vez súbelo y escribe **«Sigamos»**.
+
+Si el chat no abre el ZIP, activa en tu agente la opción de ejecutar código y crear archivos. En Mac, Safari a veces descomprime la descarga sola: si ves una carpeta, haz clic derecho y «Comprimir».
+
+## Otras formas de instalarlo (opcional)
 
 La carpeta trae `AGENTS.md` y `CLAUDE.md`: si la abres completa con tu agente, usa la skill que toca sin que la nombres.
 

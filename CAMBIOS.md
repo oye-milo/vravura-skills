@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.3.0 · 2026-12-25 · Sube el ZIP y empieza
+
+- Metes el ZIP directo en Claude o ChatGPT y escribes «Empecemos». No hay que descomprimir ni instalar skills, y tu avance se guarda en un ZIP que vuelves a subir.
+
 ## 1.2.0 · 2026-12-25 · Tu agente sabe qué hacer al abrir la carpeta
 
 - La carpeta trae `AGENTS.md` y `CLAUDE.md`, que le dicen a tu agente qué skill usar según lo que pidas.
