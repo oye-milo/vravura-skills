@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.2.0 · 2026-12-25 · Tu agente sabe qué hacer al abrir la carpeta
+
+- La carpeta trae `AGENTS.md` y `CLAUDE.md`, que le dicen a tu agente qué skill usar según lo que pidas.
+
 ## 1.1.0 · 2026-12-18 · Skills reescritas con fases, errores comunes y límites; plugin de Claude Code
 
 - `escribir-sin-sonar-a-ia`, `de-la-junta-a-las-tareas` y `correo-claro` trabajan por fases con puerta, empiezan con la línea base y terminan con una comprobación.

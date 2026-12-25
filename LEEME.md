@@ -19,6 +19,9 @@ Sobre `icm-architect`: es una skill de terceros, con licencia MIT, incluida sin 
 
 ## Instalación
 
+La carpeta trae `AGENTS.md` y `CLAUDE.md`: si la abres completa con tu agente, usa la skill que toca sin que la nombres.
+
+
 **Claude (app o claude.ai).** Sube cada carpeta de `skills/` como una skill (Ajustes, Capacidades, Skills). Súbelas una por una, con su carpeta completa. En Claude Code, copia las carpetas a `.claude/skills/` de tu proyecto, o a `~/.claude/skills/` para usarlas en todos.
 
 **ChatGPT.** Crea un Proyecto y pega el contenido de cada `SKILL.md` en las instrucciones, o súbelo como archivo. Para `escribir-sin-sonar-a-ia`, sube también `referencias/lista-negra.md`; para `correo-claro`, `referencias/asuntos-y-peticiones.md`; para `de-la-junta-a-las-tareas`, `plantillas/seguimiento-de-junta.md`. Para `icm-architect`, sube su `SKILL.md` y la carpeta `references/`.
