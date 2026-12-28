@@ -9,7 +9,7 @@
 ## Instalar en Claude Code
 
 ```
-/plugin marketplace add Milo-ve/vravura-skills
+/plugin marketplace add oye-milo/vravura-skills
 /plugin install vravura-gratis@vravura
 ```
 
